@@ -1,7 +1,5 @@
 import { useState } from 'react'
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import './App.css'
 import Signup from './components/Signup';
 import Signin from './components/Signin';
@@ -15,6 +13,7 @@ function App() {
     <Router>
       
       <Routes>
+        <Route path="/" element={<Navigate to="/signin" replace />} />
         <Route path="/signup" element={<Signup />} />
         <Route path="/signin" element={<Signin />} />
         <Route path="/dashboard" element={<Dashboard />} />
