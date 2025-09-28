@@ -1,0 +1,9 @@
+/* Updated Brand Colors with Shades */
+@import "tailwindcss";
+@theme{
+  --color-brand-white: #ffffff;
+  --color-purple-light: #e0b3ff;
+  --color-purple-medium: #b266ff;
+  --color-purple-dark: #6a0dad;
+  --color-purple-darker: #4b0082;
+}
